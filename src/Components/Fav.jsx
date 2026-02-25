@@ -70,7 +70,6 @@ export default function FavoriteCities() {
 
   if (loadingCities) return <p className='loading'>Loading cities...</p>;
 
-  // Фильтруем только избранные города
   const favoriteCities = cities.filter(city => favorites.includes(city.code));
 
   if (favoriteCities.length === 0) {
